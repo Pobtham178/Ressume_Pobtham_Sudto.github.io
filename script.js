@@ -435,7 +435,7 @@
     { key: "email", value: "Pobthamsutto@gmail.com", href: "mailto:Pobthamsutto@gmail.com", icon: "mail" },
     { key: "phone", value: "(+66) 95-956-4353", href: "tel:+66959564353", icon: "phone" },
     { key: "linkedin", value: "linkedin.com/in/pobtham-sudto-799a86282", href: "https://www.linkedin.com/in/pobtham-sudto-799a86282", icon: "linkedin", external: true },
-    { key: "website", value: "pobtham178.github.io", href: "https://pobtham178.github.io", icon: "globe", external: true },
+    { key: "website", value: "pobtham178.github.io/Ressume_Pobtham_Sudto.github.io", href: "https://pobtham178.github.io/Ressume_Pobtham_Sudto.github.io/", icon: "globe", external: true },
     { key: "github", value: "github.com/pobtham178", href: "https://github.com/pobtham178", icon: "github", external: true },
     { key: "location", valueKey: "location", href: null, icon: "pin" }
   ];
@@ -724,40 +724,40 @@
 
     container.innerHTML =
       '<div class="card transcript-card">' +
-        '<div class="transcript-header">' +
-          '<div class="transcript-title-wrap">' +
-            '<div class="transcript-icon">' + svg("doc") + "</div>" +
-            "<div>" +
-              '<h3 class="transcript-title">' + esc(tr.title) + "</h3>" +
-              '<p class="transcript-subtitle">' + esc(tr.subtitle) + "</p>" +
-            "</div>" +
-          "</div>" +
-          '<div class="transcript-actions">' +
-            '<a class="btn btn-primary btn-sm" href="' + esc(TRANSCRIPT_PDF) + '" target="_blank" rel="noopener noreferrer">' +
-              '<span class="btn-icon">' + svg("external") + "</span>" +
-              "<span>" + esc(tr.viewPdf) + "</span>" +
-            "</a>" +
-            '<a class="btn btn-outline btn-sm" href="' + esc(TRANSCRIPT_PDF) + '" download>' +
-              '<span class="btn-icon">' + svg("download") + "</span>" +
-              "<span>" + esc(tr.downloadPdf) + "</span>" +
-            "</a>" +
-            '<button type="button" class="btn btn-outline btn-sm transcript-toggle" id="transcript-toggle" aria-expanded="' + String(transcriptOpen) + '" aria-controls="transcript-body">' +
-              "<span>" + esc(transcriptOpen ? tr.hideBtn : tr.showBtn) + "</span>" +
-              '<span class="toggle-chevron' + (transcriptOpen ? " is-open" : "") + '">' + svg("chevron") + "</span>" +
-            "</button>" +
-          "</div>" +
-        "</div>" +
-        '<dl class="transcript-stats">' +
-          '<div class="stat-pill stat-pill-accent"><dt>' + esc(tr.gpaLabel) + "</dt><dd>" + esc(TRANSCRIPT_SUMMARY.gpa) + "</dd></div>" +
-          '<div class="stat-pill"><dt>' + esc(tr.creditsLabel) + "</dt><dd>" + esc(TRANSCRIPT_SUMMARY.creditsPassed) + "</dd></div>" +
-          '<div class="stat-pill"><dt>' + esc(tr.coursesLabel) + "</dt><dd>" + esc(TRANSCRIPT_SUMMARY.totalCourses) + "</dd></div>" +
-          '<div class="stat-pill"><dt>' + esc(tr.honorLabel) + "</dt><dd>" + esc(tr.honorValue) + "</dd></div>" +
-        "</dl>" +
-        '<div class="transcript-body' + (transcriptOpen ? " is-open" : "") + '" id="transcript-body"' + (transcriptOpen ? "" : " hidden") + ">" +
-          '<div class="semester-tabs" role="tablist" aria-label="Semesters">' + tabsHtml + "</div>" +
-          tablesHtml +
-          '<p class="transcript-note">' + esc(tr.note) + "</p>" +
-        "</div>" +
+      '<div class="transcript-header">' +
+      '<div class="transcript-title-wrap">' +
+      '<div class="transcript-icon">' + svg("doc") + "</div>" +
+      "<div>" +
+      '<h3 class="transcript-title">' + esc(tr.title) + "</h3>" +
+      '<p class="transcript-subtitle">' + esc(tr.subtitle) + "</p>" +
+      "</div>" +
+      "</div>" +
+      '<div class="transcript-actions">' +
+      '<a class="btn btn-primary btn-sm" href="' + esc(TRANSCRIPT_PDF) + '" target="_blank" rel="noopener noreferrer">' +
+      '<span class="btn-icon">' + svg("external") + "</span>" +
+      "<span>" + esc(tr.viewPdf) + "</span>" +
+      "</a>" +
+      '<a class="btn btn-outline btn-sm" href="' + esc(TRANSCRIPT_PDF) + '" download>' +
+      '<span class="btn-icon">' + svg("download") + "</span>" +
+      "<span>" + esc(tr.downloadPdf) + "</span>" +
+      "</a>" +
+      '<button type="button" class="btn btn-outline btn-sm transcript-toggle" id="transcript-toggle" aria-expanded="' + String(transcriptOpen) + '" aria-controls="transcript-body">' +
+      "<span>" + esc(transcriptOpen ? tr.hideBtn : tr.showBtn) + "</span>" +
+      '<span class="toggle-chevron' + (transcriptOpen ? " is-open" : "") + '">' + svg("chevron") + "</span>" +
+      "</button>" +
+      "</div>" +
+      "</div>" +
+      '<dl class="transcript-stats">' +
+      '<div class="stat-pill stat-pill-accent"><dt>' + esc(tr.gpaLabel) + "</dt><dd>" + esc(TRANSCRIPT_SUMMARY.gpa) + "</dd></div>" +
+      '<div class="stat-pill"><dt>' + esc(tr.creditsLabel) + "</dt><dd>" + esc(TRANSCRIPT_SUMMARY.creditsPassed) + "</dd></div>" +
+      '<div class="stat-pill"><dt>' + esc(tr.coursesLabel) + "</dt><dd>" + esc(TRANSCRIPT_SUMMARY.totalCourses) + "</dd></div>" +
+      '<div class="stat-pill"><dt>' + esc(tr.honorLabel) + "</dt><dd>" + esc(tr.honorValue) + "</dd></div>" +
+      "</dl>" +
+      '<div class="transcript-body' + (transcriptOpen ? " is-open" : "") + '" id="transcript-body"' + (transcriptOpen ? "" : " hidden") + ">" +
+      '<div class="semester-tabs" role="tablist" aria-label="Semesters">' + tabsHtml + "</div>" +
+      tablesHtml +
+      '<p class="transcript-note">' + esc(tr.note) + "</p>" +
+      "</div>" +
       "</div>";
 
     var toggleBtn = document.getElementById("transcript-toggle");
@@ -786,12 +786,12 @@
     if (certActions) {
       certActions.innerHTML =
         '<a class="btn btn-primary btn-sm" href="' + esc(CERTIFICATES_PDF) + '" target="_blank" rel="noopener noreferrer">' +
-          '<span class="btn-icon">' + svg("external") + "</span>" +
-          "<span>" + esc(cr.viewPdf) + "</span>" +
+        '<span class="btn-icon">' + svg("external") + "</span>" +
+        "<span>" + esc(cr.viewPdf) + "</span>" +
         "</a>" +
         '<a class="btn btn-outline btn-sm" href="' + esc(CERTIFICATES_PDF) + '" download>' +
-          '<span class="btn-icon">' + svg("download") + "</span>" +
-          "<span>" + esc(cr.downloadPdf) + "</span>" +
+        '<span class="btn-icon">' + svg("download") + "</span>" +
+        "<span>" + esc(cr.downloadPdf) + "</span>" +
         "</a>";
     }
 
@@ -799,13 +799,13 @@
       var pageUrl = CERTIFICATES_PDF + "#page=" + c.page;
       return '<li class="cert-item">' +
         '<div class="cert-info">' +
-          '<span class="cert-name">' + esc(c.title) + "</span>" +
-          '<span class="cert-meta">' + esc(c.meta) + "</span>" +
+        '<span class="cert-name">' + esc(c.title) + "</span>" +
+        '<span class="cert-meta">' + esc(c.meta) + "</span>" +
         "</div>" +
         '<a class="cert-link" href="' + esc(pageUrl) + '" target="_blank" rel="noopener noreferrer" title="' + esc(cr.openPage) + '">' +
-          esc(cr.openPage) +
+        esc(cr.openPage) +
         "</a>" +
-      "</li>";
+        "</li>";
     }).join("");
   }
 
@@ -813,16 +813,16 @@
     document.getElementById("projects-grid").innerHTML = t.projects.items.map(function (p) {
       var linkHtml = p.link
         ? '<div class="project-actions"><a class="project-link" href="' + esc(p.link) + '" target="_blank" rel="noopener noreferrer">' +
-            '<span class="btn-icon">' + svg("external") + "</span>" +
-            "<span>" + esc(t.projects.viewSlides) + "</span>" +
-          "</a></div>"
+        '<span class="btn-icon">' + svg("external") + "</span>" +
+        "<span>" + esc(t.projects.viewSlides) + "</span>" +
+        "</a></div>"
         : "";
       return '<article class="card project-card">' +
         '<h3 class="card-title">' + esc(p.name) + "</h3>" +
         "<p>" + esc(p.desc) + "</p>" +
         '<div class="project-footer">' +
-          tagList(p.tech) +
-          linkHtml +
+        tagList(p.tech) +
+        linkHtml +
         "</div>" +
         "</article>";
     }).join("");
